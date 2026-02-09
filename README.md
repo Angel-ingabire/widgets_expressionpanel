@@ -81,6 +81,3 @@ lib/
 - Constants: `pi`, `e`
 - Parentheses for grouping: `(2 + 3) * 4`
 
-## License
-
-MIT
